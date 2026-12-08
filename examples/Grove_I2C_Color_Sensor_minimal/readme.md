@@ -16,4 +16,9 @@ Der Sensor erkennt die Farbe eines Gegenstands.
 - stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen Helligkeit, die Werte für Rot, Grün und Blau und ein Farbcode
 
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).
+
 Im Sketch ist die RGB-LED mit gemeinsamer Anode eingestellt. Bei gemeinsamer Kathode setze `gemeinsameAnode` auf `false`.

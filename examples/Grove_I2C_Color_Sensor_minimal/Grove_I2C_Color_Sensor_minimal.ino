@@ -58,13 +58,14 @@ void loop() {
     // LED des Sensors ausschalten
     sensor.setInterrupt(true);
 
-    Serial.print("Helligkeit: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Helligkeit:");
     Serial.print(helligkeit);
-    Serial.print(" → Rot: ");
+    Serial.print(",Rot:");
     Serial.print(rot);
-    Serial.print(" Grün: ");
+    Serial.print(",Grün:");
     Serial.print(gruen);
-    Serial.print(" Blau: ");
+    Serial.print(",Blau:");
     Serial.print(blau);
 
     // rechne die Farben in den Bereich 0 bis 255 um
@@ -73,7 +74,7 @@ void loop() {
     int blauWert = berechneFarbWert(blau, helligkeit);
 
     // Farbe als Hex Code, wie er z.B. auf Webseiten verwendet wird
-    Serial.print(" → Farbcode: #");
+    Serial.print(",Farbcode:#");
     zeigeHex(rotWert);
     zeigeHex(gruenWert);
     zeigeHex(blauWert);
