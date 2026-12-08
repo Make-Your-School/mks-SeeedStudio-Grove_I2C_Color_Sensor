@@ -28,7 +28,8 @@ void setup() {
         Serial.println("Found sensor");
     } else {
         Serial.println("No TCS34725 found ... check your connections");
-        while (1); // halt!
+        // halt!
+        while (1);
     }
 
     // use these three pins to drive an LED
@@ -56,13 +57,16 @@ void setup() {
 void loop() {
     uint16_t clear, red, green, blue;
 
-    tcs.setInterrupt(false);      // turn on LED
+    // turn on LED
+    tcs.setInterrupt(false);
 
-    delay(60);  // takes 50ms to read
+    // takes 50ms to read
+    delay(60);
 
     tcs.getRawData(&red, &green, &blue, &clear);
 
-    tcs.setInterrupt(true);  // turn off LED
+    // turn off LED
+    tcs.setInterrupt(true);
 
     Serial.print("C:\t"); Serial.print(clear);
     Serial.print("\tR:\t"); Serial.print(red);
