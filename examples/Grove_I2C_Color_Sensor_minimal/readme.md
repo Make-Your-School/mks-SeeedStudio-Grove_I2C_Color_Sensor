@@ -11,7 +11,7 @@ Der Sensor erkennt die Farbe eines Gegenstands.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen die gemessenen Werte (`C` Helligkeit, `R` rot, `G` grün, `B` blau) und ein Farbcode
 
 Im Sketch ist die RGB-LED mit gemeinsamer Anode eingestellt. Bei gemeinsamer Kathode setze `commonAnode` auf `false`.
