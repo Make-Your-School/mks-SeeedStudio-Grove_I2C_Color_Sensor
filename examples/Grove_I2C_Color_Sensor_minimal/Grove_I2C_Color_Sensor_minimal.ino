@@ -1,3 +1,5 @@
+// minimal Beispiel für den Farb Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <Wire.h>
 #include "Adafruit_TCS34725.h"
