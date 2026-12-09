@@ -28,7 +28,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_I2C_Color_Sensor_minimal.ino");
+    Serial.println("Farbsensor-minimal.ino");
 
     // starte den Sensor
     if (!sensor.begin()) {

@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_I2C_Color_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_I2C_Color_Sensor"
-embedded_example_file: "examples/Grove_I2C_Color_Sensor_minimal/Grove_I2C_Color_Sensor_minimal.ino"
+embedded_example_file: "examples/Farbsensor-minimal/Farbsensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---
