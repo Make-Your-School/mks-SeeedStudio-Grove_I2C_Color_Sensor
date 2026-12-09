@@ -15,6 +15,8 @@ clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_I2C_Color_
 repo_prefix: "mks"
 repo_part: "Grove_I2C_Color_Sensor"
 embedded_example_file: "examples/Farbsensor-minimal/Farbsensor-minimal.ino"
+arduino_libraries:
+    - 'Adafruit TCS34725'
 status: 'active'
 difficulty: 'advanced'
 ---
