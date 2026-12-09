@@ -1,5 +1,6 @@
 // minimal Beispiel für den Farb Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_I2C_Color_Sensor
 
 #include <Wire.h>
 #include "Adafruit_TCS34725.h"
